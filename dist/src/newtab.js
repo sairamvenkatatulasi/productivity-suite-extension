@@ -1,0 +1,1 @@
+const notesDiv=document.querySelector('[data-testid="widget-notes"]'),sessionsDiv=document.querySelector('[data-testid="widget-sessions"]');chrome.storage.local.get(["notes","sessions"],e=>{notesDiv.textContent=e.notes||"No notes";const t=e.sessions||{};Object.keys(t).forEach(e=>{const t=document.createElement("div");t.textContent=e,sessionsDiv.appendChild(t)})});
